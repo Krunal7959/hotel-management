@@ -1,0 +1,201 @@
+{
+  "rooms": [
+    {
+      "id": "1",
+      "name": "Presidential Suite",
+      "type": "Presidential",
+      "price": 750,
+      "features": [
+        "WiFi",
+        "AC",
+        "Sea View",
+        "Mini Bar",
+        "Butler Service",
+        "Private Terrace"
+      ],
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "2",
+      "name": "Executive Twin Room",
+      "type": "Executive",
+      "price": 180,
+      "features": [
+        "WiFi",
+        "TV",
+        "AC",
+        "Work Desk",
+        "Coffee Machine"
+      ],
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "3",
+      "name": "Royal Penthouse",
+      "type": "Royal",
+      "price": 1200,
+      "features": [
+        "WiFi",
+        "AC",
+        "Kitchenette",
+        "Jacuzzi",
+        "Private Pool",
+        "Panoramic View"
+      ],
+      "available": false,
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "4",
+      "name": "Budget Pod",
+      "type": "Budget",
+      "price": 25,
+      "features": [
+        "WiFi",
+        "Shared Bathroom",
+        "Power Outlet"
+      ],
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "5",
+      "name": "Premium Family Villa",
+      "type": "Premium",
+      "price": 450,
+      "features": [
+        "WiFi",
+        "AC",
+        "Full Kitchen",
+        "TV",
+        "Sofa Bed",
+        "Garden Access"
+      ],
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "6",
+      "name": "Corporate Suite",
+      "type": "Corporate",
+      "price": 320,
+      "features": [
+        "WiFi",
+        "AC",
+        "Meeting Room",
+        "Mini Bar",
+        "TV",
+        "Printer Access"
+      ],
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "7",
+      "name": "Cozy Garden Cottage",
+      "type": "Cottage",
+      "price": 120,
+      "features": [
+        "WiFi",
+        "AC",
+        "Garden View",
+        "TV",
+        "Patio"
+      ],
+      "available": false,
+      "image": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "8",
+      "name": "Sky Lounge Suite",
+      "type": "Luxury",
+      "price": 880,
+      "features": [
+        "WiFi",
+        "AC",
+        "Kitchenette",
+        "Jacuzzi",
+        "Rooftop Terrace",
+        "Mini Bar",
+        "City View"
+      ],
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "9",
+      "name": "Economy Dorm",
+      "type": "Dormitory",
+      "price": 15,
+      "features": [
+        "WiFi",
+        "Shared Bathroom",
+        "Locker",
+        "Common Area"
+      ],
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "10",
+      "name": "Beachfront Villa",
+      "type": "Beachfront",
+      "price": 650,
+      "features": [
+        "WiFi",
+        "AC",
+        "Beach Access",
+        "Mini Bar",
+        "TV",
+        "Private Balcony",
+        "Ocean View"
+      ],
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "11",
+      "name": "Alpine Chalet",
+      "type": "Mountain",
+      "price": 280,
+      "features": [
+        "WiFi",
+        "AC",
+        "Mountain View",
+        "TV",
+        "Fireplace",
+        "Balcony"
+      ],
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": "12",
+      "name": "Romantic Hideaway",
+      "type": "Romantic",
+      "price": 420,
+      "features": [
+        "WiFi",
+        "AC",
+        "Jacuzzi",
+        "King Bed",
+        "Champagne Bar",
+        "Rose Petals",
+        "Private Dining"
+      ],
+      "available": false,
+      "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60"
+    }
+  ],
+  "reservations": [],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "password123",
+      "role": "admin"
+    }
+  ]
+}

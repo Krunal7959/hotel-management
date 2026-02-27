@@ -1,38 +1,107 @@
+:root {
+  /* new palette: teal primary with reddish accent */
+  --primary-color: #1abc9c;
+  --secondary-color: #16a085;
+  --accent-color: #e74c3c; /* price color */
+}
+
+body {
+  /* full‑screen background image for the entire app */
+  background: url('https://source.unsplash.com/1600x900/?hotel,luxury') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #2b2d42;
+}
+
+/* application wrapper gets a semi‑opaque white so text is readable */
 .App {
-  text-align: center;
+  background-color: rgba(255,255,255,0.9);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* utility class for price text */
+.price {
+  color: var(--accent-color);
+  font-weight: 600;
+  font-size: 1.1rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+/* login / signup page background and card styling */
+.login-container,
+.signup-container {
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  background: rgba(0,0,0,0.4) url('https://source.unsplash.com/1600x900/?hotel,lobby') no-repeat center center fixed;
+  background-size: cover;
 }
 
-.App-link {
-  color: #61dafb;
+.login-card,
+.signup-card {
+  backdrop-filter: blur(8px);
+  background-color: rgba(255,255,255,0.85);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.room-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+.navbar-brand {
+  letter-spacing: 1px;
+  color: #fff !important;
+}
+
+.navbar .nav-link {
+  color: #fff !important;
+}
+
+.navbar .btn-primary {
+  background-color: #fff;
+  color: var(--primary-color);
+}
+
+.navbar .btn-primary:hover {
+  background-color: #f0f0f0;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.form-control, .form-select {
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border-color: #e0e0e0;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.25rem rgba(67, 97, 238, 0.1);
+}
+
+.badge {
+  padding: 0.5em 1em;
+  font-weight: 500;
+}
+
+.table thead th {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
 }
